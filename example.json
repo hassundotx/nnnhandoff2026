@@ -1,0 +1,10 @@
+{
+  "views": ["S","SE","E_profile","NE","N","NW","W_profile","SW"],
+  "jobs": [
+    {"name":"idle","action":"Idle","range":[0,95,1]},
+    {"name":"walk","action":"Casual_Walk","range":[0,99,1]},
+    {"name":"wave","action":"Big_Wave_Hello","range":[0,128,1]},
+    {"name":"sway","action":"Happy_Sway","range":[0,239,1]},
+    {"name":"walk-no-lighter","action":"Casual_Walk","range":[0,99,1],"hide_collections":["07_Prop_BicLighter_Tape"]}
+  ]
+}

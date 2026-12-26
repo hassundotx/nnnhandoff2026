@@ -1,0 +1,5 @@
+{"views":["S","SE","E_profile","NE","N","NW","W_profile","SW"],"jobs":[
+{"name":"rest","action":"REST","range":[1,1,1]},
+{"name":"walk","action":"Casual_Walk","range":[0,96,12],"views":["S","E_profile","W_profile"]},
+{"name":"walk-no-lighter","action":"Casual_Walk","range":[0,96,12],"views":["W_profile"],"hide_collections":["07_Prop_BicLighter_Tape"]},
+{"name":"wave","action":"Big_Wave_Hello","range":[24,24,1],"views":["S"]}]}
